@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#F5F0E8" />
+  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#332820" stroke-opacity="0.24" stroke-width="1.2" />
+  <line x1="18" y1="14" x2="46" y2="14" stroke="#C99C99" stroke-width="1.5" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#29231F" font-family="Georgia, 'Times New Roman', serif" font-weight="500" font-size="23" letter-spacing="1">TA</text>
+  <line x1="22" y1="50" x2="42" y2="50" stroke="#D8C5A5" stroke-width="1.5" />
+</svg>

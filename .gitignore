@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+
+# TypeScript & local caches
+*.tsbuildinfo
+.vite/
+.cache/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary screenshots & test artifacts
+playwright-report/
+test-results/
+audit_*.png
+scratch/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
